@@ -1,0 +1,14 @@
+C:\Users\seeyon kumar maloji\BoardGames\bin\Debug\net10.0\BoardGames.exe
+C:\Users\seeyon kumar maloji\BoardGames\bin\Debug\net10.0\BoardGames.deps.json
+C:\Users\seeyon kumar maloji\BoardGames\bin\Debug\net10.0\BoardGames.runtimeconfig.json
+C:\Users\seeyon kumar maloji\BoardGames\bin\Debug\net10.0\BoardGames.dll
+C:\Users\seeyon kumar maloji\BoardGames\bin\Debug\net10.0\BoardGames.pdb
+C:\Users\seeyon kumar maloji\BoardGames\obj\Debug\net10.0\BoardGames.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\seeyon kumar maloji\BoardGames\obj\Debug\net10.0\BoardGames.AssemblyInfoInputs.cache
+C:\Users\seeyon kumar maloji\BoardGames\obj\Debug\net10.0\BoardGames.AssemblyInfo.cs
+C:\Users\seeyon kumar maloji\BoardGames\obj\Debug\net10.0\BoardGames.csproj.CoreCompileInputs.cache
+C:\Users\seeyon kumar maloji\BoardGames\obj\Debug\net10.0\BoardGames.dll
+C:\Users\seeyon kumar maloji\BoardGames\obj\Debug\net10.0\refint\BoardGames.dll
+C:\Users\seeyon kumar maloji\BoardGames\obj\Debug\net10.0\BoardGames.pdb
+C:\Users\seeyon kumar maloji\BoardGames\obj\Debug\net10.0\BoardGames.genruntimeconfig.cache
+C:\Users\seeyon kumar maloji\BoardGames\obj\Debug\net10.0\ref\BoardGames.dll
